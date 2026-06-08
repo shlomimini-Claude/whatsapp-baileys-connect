@@ -1,0 +1,11 @@
+{
+  "name": "whatsapp-mcp-shim",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Thin MCP server exposing the local Baileys bridge (send/read WhatsApp) to Claude Desktop + Code",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.28.0",
+    "zod": "^3.23.8"
+  }
+}

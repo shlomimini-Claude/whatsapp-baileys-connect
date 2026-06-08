@@ -1,0 +1,11 @@
+# Runtime / secrets — never commit these
+session/
+*.log
+qr.png
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db

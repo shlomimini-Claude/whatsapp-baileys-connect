@@ -1,0 +1,11 @@
+{
+  "whatsapp": {
+    "command": "__NODE__",
+    "args": [
+      "__HOME__/.whatsapp-mcp/mcp/server.js"
+    ],
+    "env": {
+      "WA_BRIDGE_URL": "http://127.0.0.1:3100"
+    }
+  }
+}

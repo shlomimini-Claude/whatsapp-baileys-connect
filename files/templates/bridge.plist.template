@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>ai.whatsapp-mcp.bridge</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>__NODE__</string>
+        <string>__HOME__/.whatsapp-mcp/bridge/bridge.js</string>
+        <string>--port</string>
+        <string>3100</string>
+        <string>--session</string>
+        <string>__HOME__/.whatsapp-mcp/session</string>
+    </array>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>HOME</key>
+        <string>__HOME__</string>
+        <key>PATH</key>
+        <string>__NODE_DIR__:/usr/local/bin:/usr/bin:/bin</string>
+        <key>WHATSAPP_MODE</key>
+        <string>bot</string>
+        <key>WHATSAPP_ALLOWED_USERS</key>
+        <string>*</string>
+        <key>WHATSAPP_REPLY_PREFIX</key>
+        <string></string>
+    </dict>
+
+    <key>WorkingDirectory</key>
+    <string>__HOME__/.whatsapp-mcp/bridge</string>
+
+    <key>StandardOutPath</key>
+    <string>__HOME__/.whatsapp-mcp/logs/bridge.out.log</string>
+    <key>StandardErrorPath</key>
+    <string>__HOME__/.whatsapp-mcp/logs/bridge.err.log</string>
+
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+</dict>
+</plist>
